@@ -210,7 +210,7 @@ docker run -p 8080:80 nginx
 **Volume mounting (-v):**
 ```bash
 # Mount host directory to container
-docker run -v /home/user/code:/app ubuntu:22.04
+docker run -v "$HOME/code":/app ubuntu:22.04
 
 # Named volume
 docker volume create my_data
@@ -521,9 +521,9 @@ log/
 ### 4. Don't Run as Root
 ```dockerfile
 # Create non-root user
-RUN useradd -m -u 1000 robot
+RUN useradd -m -d /opt/robot -u 1000 robot
 USER robot
-WORKDIR /home/robot
+WORKDIR /opt/robot
 ```
 
 ---

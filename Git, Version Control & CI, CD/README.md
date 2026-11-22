@@ -280,7 +280,7 @@ If your navigation package depends on a custom costmap plugin:
 
 ```bash
 cd ~/ros2_ws/src/my_robot_navigation
-git submodule add https://github.com/company/custom_costmap_plugin.git plugins/custom_costmap
+git submodule add https://github.com/example-org/custom_costmap_plugin.git plugins/custom_costmap
 
 # Clone a repo with submodules
 git clone --recursive https://github.com/yourname/my_robot_navigation.git
@@ -318,8 +318,8 @@ git commit -m "feat(maps): add warehouse map for testing"
 # scripts/download_assets.sh
 
 #!/bin/bash
-wget https://company-storage.com/models/yolov5.onnx -P models/
-wget https://company-storage.com/maps/warehouse.pgm -P maps/
+wget https://storage.example.com/models/yolov5.onnx -P models/
+wget https://storage.example.com/maps/warehouse.pgm -P maps/
 ```
 
 ---

@@ -39,9 +39,9 @@ cd /            # Go to root
 ```
 
 **Paths:**
-- Absolute: `/home/user/ros2_ws` (starts with /)
+- Absolute: `/opt/ros/humble` (starts with /)
 - Relative: `../src` (relative to current location)
-- Home shortcut: `~/Documents` (~ means /home/user)
+- Home shortcut: `~/Documents` (~ means your home directory, `$HOME`)
 
 ---
 
