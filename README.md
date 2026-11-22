@@ -37,3 +37,7 @@ Each folder contains focused explanations on specific topics. Start with the bas
 10. **PyTorch** / **TensorFlow** - Add AI/ML capabilities to your robots
 11. **NVIDIA Robotics Stack** - Explore GPU-accelerated simulation and deployment
 12. **Unity** - Explore robotics simulation and visualization
+
+## License
+
+MIT, see LICENSE.
