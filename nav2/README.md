@@ -612,5 +612,7 @@ ros2 launch nav2_bringup navigation_launch.py log_level:=debug
 5. Test single-goal navigation
 6. Try waypoint navigation
 7. Move to real robot
+
+Optional project companion: [BotsTest navigation, mapping, and localization](https://botstest.com/roadmaps/build/navigation-mapping-localization/) gives a checklist for validating a map, repeating waypoint routes, and documenting recovery behaviour.
    
 ---
